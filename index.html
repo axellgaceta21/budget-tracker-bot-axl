@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Budget Tracker Bot - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="./images/logo.png">
+</head>
+<body>
+
+  <div class="container">
+
+    <section class="hero">
+      <center><span class="tag">n8n × Telegram × OpenAI Automation</span>
+      <h1>AI Budget Tracker Bot</h1>
+      <p class="subtitle">
+        A smart, automated assistant that lets you track your daily expenses simply by snapping a photo of your receipt. Built inside Telegram, it instantly reads the text using artificial intelligence, categorizes your purchases, saves the data to a spreadsheet, and keeps you on top of your monthly budget in real time.</center>
+      </p>
+
+      <div class="hero-image">
+        <img src="images/main.png" alt="Behind the scenes visual workflow mapping" />
+      </div>
+
+      <div class="hero-grid">
+        <div class="card">
+          <div class="card-badge focus-badge">The Problem It Solves</div>
+          <h3>No More Manual Typing</h3>
+          <p>Manually logging expenses into phone apps or spreadsheets is tedious and easily forgotten. This system completely replaces manual data entry with a simple point-and-shoot camera solution that takes less than 5 seconds.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-badge ai-badge">The Smart Layer</div>
+          <h3>AI-Powered Eyes</h3>
+          <p>By connecting directly to advanced OpenAI Vision models, the bot reads unstructured text from crumpled, real-world receipts and instantly transforms them into cleanly sorted, readable digital line items.</p>
+        </div>
+      </div>
+    </section>
+
+    <center><section class="section-block">
+      <h2>Workflow Architecture</h2>
+      <p class="section-desc">A simple look at the journey your receipt takes from the moment you send a message until your database is securely updated.</p></center>
+      
+      <div class="architecture-vertical">
+        <div class="arch-step">
+          <div class="arch-dot"></div>
+          <div class="arch-node">User takes a photo of receipt</div>
+        </div>
+        <div class="arch-line"></div>
+        
+        <div class="arch-step">
+          <div class="arch-dot platform-telegram"></div>
+          <div class="arch-node text-telegram">Telegram Bot</div>
+        </div>
+        <div class="arch-line"></div>
+        
+        <div class="arch-step">
+          <div class="arch-dot platform-n8n"></div>
+          <div class="arch-node text-n8n">n8n Automation Central</div>
+        </div>
+        <div class="arch-line"></div>
+        
+        <div class="arch-step">
+          <div class="arch-dot"></div>
+          <div class="arch-node">Image Downloader</div>
+        </div>
+        <div class="arch-line"></div>
+        
+        <div class="arch-step">
+          <div class="arch-dot platform-ai"></div>
+          <div class="arch-node text-ai">OpenAI Smart Scanner</div>
+        </div>
+        <div class="arch-line"></div>
+        
+        <div class="arch-step">
+          <div class="arch-dot"></div>
+          <div class="arch-node">Extracts the Data</div>
+        </div>
+        <div class="arch-line"></div>
+        
+        <div class="arch-step">
+          <div class="arch-dot platform-sheets"></div>
+          <div class="arch-node text-sheets">Google Sheets Database</div>
+        </div>
+        <div class="arch-line"></div>
+        
+        <div class="arch-step">
+          <div class="arch-dot platform-telegram"></div>
+          <div class="arch-node text-telegram">Telegram Summary Reply</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Step-by-Step System Workflow</h2>
+      <p class="section-desc">Take a look at exactly what happens under the hood during a single expense logging cycle.</p>
+      
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>User Sends a Receipt</h3>
+            <p>You open Telegram, snap a quick photo of your grocery bill, coffee receipt, or transit ticket, and hit send. The bot recognizes it instantly.</p>
+            <div class="step-img-wrap-compact hover-zoom"><img src="images/1.png" alt="Telegram receipt image upload overview" /></div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Automation Listens for Messages</h3>
+            <p>Our background system (built with n8n) stays awake 24/7 listening for interactions. It immediately catches your text or photo, sorting out who sent it and what chat it came from.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Receipt Image is Downloaded</h3>
+            <p>The system safely verifies that a picture was indeed uploaded, accesses Telegram's delivery vaults, and grabs the file so our smart scanner can read it.</p>
+            <div class="step-img-wrap"><img src="images/2.png" alt="Retrieving photo step diagram" /></div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>AI Reads the Receipt</h3>
+            <p>The system reads the receipt like human eyes would. It accurately identifies the vendor name, shopping date, pricing total, currency type, individual items, and figures out the best category (e.g., Food & Drinks or Travel).</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">05</div>
+          <div class="step-content">
+            <h3>Stored in Google Sheets</h3>
+            <p>Instead of manually keying in dates and numbers, the extracted details are automatically logged into your personal spreadsheet. This serves as your secure history log.</p>
+            <div class="step-img-wrap"><img src="images/3.png" alt="Google Sheets automated logging records" /></div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-num">06</div>
+          <div class="step-content">
+            <h3>Instant Confirmation Reply</h3>
+            <p>The bot wraps up the task by messaging you back with a clean breakdown of what was logged, alongside a helpful tally showing how much budget you have left for the month.</p>
+            <div class="step-img-wrap"><img src="images/4.png" alt="Telegram success confirmation layout" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>On-Demand Interactive Commands</h2>
+      <p class="section-desc">Beyond reading receipts, you can explicitly ask the bot for status overviews, settings configurations, and text-based assistance sheets.</p>
+      
+      <div class="commands-grid">
+        <div class="command-card">
+          <div class="command-text">
+            <div class="command-header">
+              <span class="cmd-badge">/start</span>
+              <h4>System Welcome Menu</h4>
+            </div>
+            <p>Welcomes new users with an interactive, friendly message outlining how to use the assistant and displaying all available tools.</p>
+          </div>
+          <div class="command-img-wrap">
+            <img src="images/5.png" alt="Welcome onboarding layout screen" />
+          </div>
+        </div>
+
+        <div class="command-card">
+          <div class="command-text">
+            <div class="command-header">
+              <span class="cmd-badge">/summary</span>
+              <h4>Monthly Expense Breakdown</h4>
+            </div>
+            <p>Queries your Google Sheet instantly to tally your exact totals spent within specific categories for the active billing month.</p>
+          </div>
+          <div class="command-img-wrap">
+            <img src="images/6.png" alt="Summary metrics display menu" />
+          </div>
+        </div>
+
+        <div class="command-card">
+          <div class="command-text">
+            <div class="command-header">
+              <span class="cmd-badge">/budget</span>
+              <h4>Monthly Safety Caps</h4>
+            </div>
+            <p>Allows you to easily input spending thresholds. If you query without a number or make a typo, the system intelligently guides you on the correct usage format.</p>
+          </div>
+          <div class="command-img-wrap">
+            <img src="images/7.png" alt="Budget updating tool screen" />
+          </div>
+        </div>
+
+        <div class="command-card">
+          <div class="command-text">
+            <div class="command-header">
+              <span class="cmd-badge">/categories</span>
+              <h4>Category Tracking Log</h4>
+            </div>
+            <p>Presents a clean breakdown showing exactly where your wallet allocations are going, grouped by your active lifestyle expenses.</p>
+          </div>
+          <div class="command-img-wrap">
+            <img src="images/8.png" alt="Categories log overview window" />
+          </div>
+        </div>
+
+        <div class="command-card">
+          <div class="command-text">
+            <div class="command-header">
+              <span class="cmd-badge">/help</span>
+              <h4>Interactive Digital Manual</h4>
+            </div>
+            <p>A simple dashboard guide explaining what everything does, complete with pro-tips on how to use text-free features easily.</p>
+          </div>
+          <div class="command-img-wrap">
+            <img src="images/9.png" alt="Help user instruction manual screen" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Technologies Used</h2>
+      <p class="section-desc">The secure, modern tools working together seamlessly behind the scenes to run this pipeline.</p>
+      <div class="tech">
+        <span class="chip">Telegram Bot API</span>
+        <span class="chip">n8n Automation Engine</span>
+        <span class="chip">OpenAI Smart Vision</span>
+        <span class="chip">Google Sheets Cloud Storage</span>
+        <span class="chip">Automated Data Verification</span>
+      </div>
+    </section>
+
+  </div>
+
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="logo-aura-container">
+          <img src="images/logo.png" alt="Axell Gaceta Portfolio Identity Logo" class="footer-logo">
+        </div>
+        <div class="brand-text">
+          <h2>Made by <span>Axell Gaceta</span></h2>
+          <p>Web Developer • AI Automation Builder</p>
+        </div>
+      </div>
+      
+      <div class="footer-buttons">
+        <a href="https://axell-builds.lovable.app/#home" class="footer-btn" target="_blank">
+          <span class="icon">💼</span> Portfolio
+        </a>
+        <a href="https://calendar.app.google/RQwQhaRL65RpPxYm9" class="footer-btn primary" target="_blank">
+          <span class="icon">📅</span> Book Discovery Call
+        </a>
+        <a href="https://github.com/axellgaceta21/" class="footer-btn" target="_blank">
+          <span class="icon">💻</span> GitHub
+        </a>
+        <a href="mailto:gacetaaxell@gmail.com" class="footer-btn" target="_blank">
+          <span class="icon">✉️</span> Email
+        </a>
+      </div>
+      
+      <div class="footer-copyright">
+        <p>© 2026 Axell Gaceta • Engineered with n8n, OpenAI, Google Workspace APIs, and Modern Frontend Stacks</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
